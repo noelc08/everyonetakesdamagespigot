@@ -1,0 +1,6 @@
+name: Everyonetakesdamage
+main: me.noel.everyonetakesdamage.Everyonetakesdamage
+version: 1.0
+api-version: 1.21
+author: Noel
+description: Makes all players take damage together
